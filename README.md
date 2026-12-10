@@ -11,6 +11,8 @@
   <img src="reports/dashboard-final-1648x923.png" alt="Himalayan Flash Flood Intelligence Platform dashboard" width="100%" />
 </p>
 
+[GitHub repository](https://github.com/ajay-coder-001/FLASH_FLOOD_DETECTION)
+
 ## Why this project stands out
 
 This is not a generic dashboard mock-up. It combines an interactive Streamlit interface with a transparent research workflow for Himalayan flash-flood intelligence:
@@ -59,7 +61,7 @@ Historical evidence + sampled terrain + rainfall context
 ## Quick start (Windows)
 
 ```powershell
-Set-Location -LiteralPath 'C:\path\to\himalayan-flash-flood-intelligence-platform'
+Set-Location -LiteralPath 'C:\path\to\FLASH_FLOOD_DETECTION'
 py -3.12 -m venv .venv
 & '.\.venv\Scripts\Activate.ps1'
 python -m pip install --upgrade pip
@@ -77,9 +79,9 @@ Or use the packaged helper:
 
 ## Public demo deployment
 
-The GitHub repository is ready for Streamlit Community Cloud. Open [share.streamlit.io](https://share.streamlit.io/), sign in with GitHub, and create an app with these coordinates:
+The project is published in [ajay-coder-001/FLASH_FLOOD_DETECTION](https://github.com/ajay-coder-001/FLASH_FLOOD_DETECTION) and can be deployed with [Streamlit Community Cloud](https://share.streamlit.io/). Sign in with GitHub and create an app with these coordinates:
 
-- Repository: `HarshRaj200AIML/himalayan-flash-flood-intelligence-platform`
+- Repository: `ajay-coder-001/FLASH_FLOOD_DETECTION`
 - Branch: `main`
 - Entrypoint: `app/streamlit_app.py`
 - Python: `3.12`
