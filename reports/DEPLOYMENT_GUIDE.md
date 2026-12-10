@@ -29,7 +29,7 @@ The project is published in the public GitHub repository. Open [share.streamlit.
 | Python version | `3.12` |
 | Secrets | Leave empty |
 
-The repository includes `.streamlit/config.toml`, `requirements.txt`, and the data/model inputs needed by the app. A Community Cloud deployment is not complete until the workspace shows the app as running and its generated `streamlit.app` URL returns the dashboard. After deployment, add that URL to the repository and GitHub profile README.
+The repository includes `.streamlit/config.toml`, `requirements.txt`, and the data/model inputs needed by the app. The published dashboard is available at [the live Streamlit app](https://ajay-coder-001-flash-flood-detection-appstreamlit-app-ekrem9.streamlit.app/).
 
 Without activation:
 

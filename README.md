@@ -11,7 +11,7 @@
   <img src="reports/dashboard-final-1648x923.png" alt="Himalayan Flash Flood Intelligence Platform dashboard" width="100%" />
 </p>
 
-[GitHub repository](https://github.com/ajay-coder-001/FLASH_FLOOD_DETECTION)
+[Live Streamlit app](https://ajay-coder-001-flash-flood-detection-appstreamlit-app-ekrem9.streamlit.app/) · [GitHub repository](https://github.com/ajay-coder-001/FLASH_FLOOD_DETECTION)
 
 ## Why this project stands out
 
@@ -87,7 +87,7 @@ The project is published in [ajay-coder-001/FLASH_FLOOD_DETECTION](https://githu
 - Python: `3.12`
 - Secrets: none required
 
-Community Cloud requires the owner to authorize its GitHub connection before it can deploy the repository. After deployment, add the generated app URL to this README and profile.
+Live app: [Open the deployed dashboard](https://ajay-coder-001-flash-flood-detection-appstreamlit-app-ekrem9.streamlit.app/).
 
 ## Validation snapshot
 
